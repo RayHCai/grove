@@ -36,7 +36,7 @@
     "devDependencies": {
         "@platform/renderer": "workspace:*",
         "@platform/transport": "workspace:*",
-        "typescript": "^7.0.2",
-        "vitest": "^5.0.5"
+        "typescript": "^7.1.2",
+        "vitest": "^5.1.2"
     }
 }
